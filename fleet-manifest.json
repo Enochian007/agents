@@ -1,0 +1,516 @@
+{
+  "generated": "2026-11-28",
+  "source": "uploads/fleet-map.md",
+  "employees": [
+    {
+      "name": "chief-of-staff-employee",
+      "meta": {
+        "root": "`/workspace/chief-of-staff-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`cos-latest.md`",
+        "weekly_output": "`metrics/metrics-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-10-22",
+        "last_confirmed": "2026-11-02",
+        "first_run": "2026-10-22"
+      },
+      "routines": [
+        {
+          "routine": "cos-fleet-reconcile",
+          "days": "mon-fri",
+          "window": "07:00 to 11:30",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "cos-fault-dossier",
+          "days": "mon-fri",
+          "window": "14:15 to 18:00",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "cos-market-sweep",
+          "days": "wed",
+          "window": "09:45 to 14:00",
+          "key": "YYYY-Www",
+          "lane": "heavy"
+        },
+        {
+          "routine": "cos-metrics-review",
+          "days": "thu",
+          "window": "10:15 to 15:00",
+          "key": "YYYY-Www",
+          "lane": "conditional"
+        },
+        {
+          "routine": "cos-decision-brief",
+          "days": "fri",
+          "window": "15:45 to 19:00",
+          "key": "YYYY-Www",
+          "lane": "never"
+        },
+        {
+          "routine": "cos-charter-and-fleet-audit",
+          "days": "first-weekday",
+          "window": "11:45 to 17:00",
+          "key": "YYYY-MM",
+          "lane": "light"
+        },
+        {
+          "routine": "cos-decision-review",
+          "days": "last-weekday",
+          "window": "12:45 to 17:30",
+          "key": "YYYY-MM",
+          "lane": "never"
+        }
+      ]
+    },
+    {
+      "name": "web-dev-employee",
+      "meta": {
+        "root": "`/workspace/web-dev-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`web-latest.md`",
+        "weekly_output": "`reports/report-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-10-22",
+        "last_confirmed": "2026-11-02",
+        "first_run": "installing on 2026-10-22, run log first written that day",
+        "registration": "not registered by its own install run, per its own run log; its jobs are the member's to register and this kit changes none of them"
+      },
+      "routines": [
+        {
+          "routine": "web-site-sweep",
+          "days": "mon-fri",
+          "window": "06:30 to 09:45",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "web-standup",
+          "days": "mon-fri",
+          "window": "07:15 to 11:30",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "web-fix-runner",
+          "days": "mon-fri",
+          "window": "08:00 to 13:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "web-platform-guard",
+          "days": "mon",
+          "window": "10:15 to 15:00",
+          "key": "YYYY-Www",
+          "lane": "heavy"
+        },
+        {
+          "routine": "web-inventory-refresh",
+          "days": "first-weekday",
+          "window": "11:30 to 16:00",
+          "key": "YYYY-MM",
+          "lane": "light"
+        },
+        {
+          "routine": "web-dependency-run",
+          "days": "wed",
+          "window": "13:15 to 17:00",
+          "key": "YYYY-Www",
+          "lane": "conditional"
+        },
+        {
+          "routine": "web-weekly-report",
+          "days": "fri",
+          "window": "15:15 to 18:00",
+          "key": "YYYY-Www",
+          "lane": "light"
+        },
+        {
+          "routine": "web-guardrail-review",
+          "days": "last-weekday",
+          "window": "16:30 to 19:30",
+          "key": "YYYY-MM",
+          "lane": "never"
+        }
+      ]
+    },
+    {
+      "name": "ad-manager-employee",
+      "meta": {
+        "root": "`/workspace/ad-manager-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`ads-latest.md`",
+        "weekly_output": "`changes/change-list-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-11-02",
+        "last_confirmed": "2026-11-02",
+        "first_run": "2026-10-22",
+        "registration": "no record on any weekday after 2026-10-23 in its own run log; its jobs are the member's to register and this kit changes none of them"
+      },
+      "routines": [
+        {
+          "routine": "ads-account-read",
+          "days": "mon-fri",
+          "window": "06:30 to 09:45",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "ads-desk-standup",
+          "days": "mon-fri",
+          "window": "07:15 to 11:30",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "ads-creative-studio",
+          "days": "mon-fri",
+          "window": "08:00 to 12:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "ads-build-desk",
+          "days": "mon-fri",
+          "window": "09:00 to 13:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "ads-change-list",
+          "days": "fri",
+          "window": "15:45 to 19:00",
+          "key": "YYYY-Www",
+          "lane": "light"
+        },
+        {
+          "routine": "ads-account-intake",
+          "days": "first-weekday",
+          "window": "12:45 to 17:00",
+          "key": "YYYY-MM",
+          "lane": "conditional"
+        },
+        {
+          "routine": "ads-creative-retro",
+          "days": "last-weekday",
+          "window": "13:45 to 17:30",
+          "key": "YYYY-MM",
+          "lane": "light"
+        }
+      ]
+    },
+    {
+      "name": "customer-service-employee",
+      "meta": {
+        "root": "`/workspace/customer-service-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`csat-latest.md`",
+        "weekly_output": "`report/satisfaction-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-11-02",
+        "last_confirmed": "2026-11-02",
+        "first_run": "2026-10-23",
+        "registration": "no record on any weekday after 2026-10-23 in its own run log; its jobs are the member's to register and this kit changes none of them"
+      },
+      "routines": [
+        {
+          "routine": "csat-inbox-sweep",
+          "days": "mon-fri",
+          "window": "06:30 to 09:45",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "csat-desk-standup",
+          "days": "mon-fri",
+          "window": "07:15 to 11:30",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "csat-reply-desk",
+          "days": "mon-fri",
+          "window": "08:00 to 12:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "csat-churn-watch",
+          "days": "mon-fri",
+          "window": "09:05 to 13:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "csat-deflection-desk",
+          "days": "wed",
+          "window": "10:45 to 15:00",
+          "key": "YYYY-Www",
+          "lane": "light"
+        },
+        {
+          "routine": "csat-satisfaction-report",
+          "days": "fri",
+          "window": "15:45 to 19:00",
+          "key": "YYYY-Www",
+          "lane": "conditional"
+        },
+        {
+          "routine": "csat-desk-intake",
+          "days": "first-weekday",
+          "window": "12:45 to 17:00",
+          "key": "YYYY-MM",
+          "lane": "light"
+        },
+        {
+          "routine": "csat-taxonomy-refresh",
+          "days": "last-weekday",
+          "window": "13:45 to 17:30",
+          "key": "YYYY-MM",
+          "lane": "light"
+        }
+      ]
+    },
+    {
+      "name": "sales-employee",
+      "meta": {
+        "root": "`/workspace/sales-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`sales-latest.md`",
+        "weekly_output": "`review/review-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-11-02",
+        "last_confirmed": "2026-11-02",
+        "first_run": "2026-10-23",
+        "registration": "no record on any weekday after 2026-10-23 in its own run log; its jobs are the member's to register and this kit changes none of them"
+      },
+      "routines": [
+        {
+          "routine": "sales-prospect-sweep",
+          "days": "mon-fri",
+          "window": "06:30 to 09:45",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "sales-desk-standup",
+          "days": "mon-fri",
+          "window": "07:15 to 11:30",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "sales-first-touch-drafts",
+          "days": "mon-fri",
+          "window": "08:00 to 12:00",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "sales-followup-sweep",
+          "days": "mon-fri",
+          "window": "13:15 to 17:00",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "sales-pipeline-review",
+          "days": "fri",
+          "window": "15:45 to 19:00",
+          "key": "YYYY-Www",
+          "lane": "conditional"
+        },
+        {
+          "routine": "sales-desk-setup",
+          "days": "first-weekday",
+          "window": "10:45 to 15:00",
+          "key": "YYYY-MM",
+          "lane": "light"
+        },
+        {
+          "routine": "sales-qualification-refresh",
+          "days": "last-weekday",
+          "window": "11:15 to 15:30",
+          "key": "YYYY-MM",
+          "lane": "light"
+        }
+      ]
+    },
+    {
+      "name": "seo-employee",
+      "meta": {
+        "root": "`/workspace/seo-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`seo-latest.md`",
+        "weekly_output": "`scoreboard/scoreboard-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-11-02",
+        "last_confirmed": "2026-11-02",
+        "first_run": "2026-10-22",
+        "registration": "no record on any weekday after 2026-10-23 in its own run log; its jobs are the member's to register and this kit changes none of them"
+      },
+      "routines": [
+        {
+          "routine": "seo-standup",
+          "days": "mon-fri",
+          "window": "07:00 to 11:30",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "seo-draft-run",
+          "days": "mon-fri",
+          "window": "07:45 to 12:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "seo-publish-run",
+          "days": "mon-fri",
+          "window": "09:00 to 13:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "seo-index-sweep",
+          "days": "tue",
+          "window": "10:45 to 16:00",
+          "key": "YYYY-Www",
+          "lane": "heavy"
+        },
+        {
+          "routine": "seo-calendar-refill",
+          "days": "wed",
+          "window": "12:45 to 17:00",
+          "key": "YYYY-Www",
+          "lane": "conditional"
+        },
+        {
+          "routine": "seo-answer-visibility",
+          "days": "thu",
+          "window": "10:45 to 14:00",
+          "key": "YYYY-Www",
+          "lane": "conditional"
+        },
+        {
+          "routine": "seo-rank-review",
+          "days": "fri",
+          "window": "15:45 to 19:00",
+          "key": "YYYY-Www",
+          "lane": "heavy"
+        },
+        {
+          "routine": "seo-intake-and-map",
+          "days": "first-weekday",
+          "window": "14:15 to 18:00",
+          "key": "YYYY-MM",
+          "lane": "conditional"
+        }
+      ]
+    },
+    {
+      "name": "social-media-employee",
+      "meta": {
+        "root": "`/workspace/social-media-employee`",
+        "contract": "CONTRACT.md",
+        "schedule": "SCHEDULE.md",
+        "runlog": "runlog.jsonl",
+        "paused_file": "PAUSED",
+        "browser_lock": "state/browser-lock.json",
+        "state_files": "`state/<routine-id>.json`",
+        "digest": "`soc-latest.md`",
+        "weekly_output": "`scorecard/scorecard-YYYY-Www.md`",
+        "present": "true",
+        "first_seen": "2026-11-02",
+        "last_confirmed": "2026-11-02",
+        "first_run": "2026-10-23",
+        "registration": "no record on any weekday after 2026-10-23 in its own run log; its jobs are the member's to register and this kit changes none of them"
+      },
+      "routines": [
+        {
+          "routine": "soc-engagement-sweep",
+          "days": "mon-fri",
+          "window": "05:30 to 08:00",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "soc-calendar-standup",
+          "days": "mon-fri",
+          "window": "06:40 to 07:20",
+          "key": "YYYY-MM-DD",
+          "lane": "never"
+        },
+        {
+          "routine": "soc-publish-run",
+          "days": "mon-fri",
+          "window": "07:22 to 11:00",
+          "key": "YYYY-MM-DD",
+          "lane": "light"
+        },
+        {
+          "routine": "soc-material-sweep",
+          "days": "mon-fri",
+          "window": "08:00 to 12:30",
+          "key": "YYYY-MM-DD",
+          "lane": "heavy"
+        },
+        {
+          "routine": "soc-draft-queue",
+          "days": "mon-fri",
+          "window": "09:05 to 15:00",
+          "key": "YYYY-MM-DD",
+          "lane": "conditional"
+        },
+        {
+          "routine": "soc-performance-review",
+          "days": "fri",
+          "window": "15:45 to 19:00",
+          "key": "YYYY-Www",
+          "lane": "heavy"
+        },
+        {
+          "routine": "soc-intake-and-voice",
+          "days": "first-weekday",
+          "window": "12:45 to 17:00",
+          "key": "YYYY-MM",
+          "lane": "light"
+        }
+      ]
+    }
+  ]
+}
